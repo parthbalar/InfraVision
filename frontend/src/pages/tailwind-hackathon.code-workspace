@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../../.."
+		},
+		{
+			"path": "../../../../../../../xampp/htdocs"
+		},
+		{
+			"path": "../../../../../../../xampp/htdocs/house_rental"
+		}
+	],
+	"settings": {}
+}
